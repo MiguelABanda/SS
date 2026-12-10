@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Ejercicio1</title>
+</head>
+<body>
+    <h1 class="titulo">Hola soy Miguel Banda</h1>
+    <p>Presentación: <br> Hola mi nombre es Miguel Banda actualmente me encuentro estudiando en FACPyA en la carrera de Tecnologias de la Información </p>
+    
+    <hr>
+    <p id="estado" aria-live="polite"></p>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Correo</th>
+                <th>Rol</th>
+            </tr>
+        </thead>
+        <tbody id="cuerpoTabla"></tbody>
+    </table>    
+    <hr>
+
+    <form id="formulario" action="">
+        <div>
+            <label for="INombre">Ingresa tu nombre</label>
+            <input type="text" id="INombre" placeholder="Ingresa tu nombre">
+        </div>
+
+        <div>
+            <label for="ICorreo">Ingresa tu correo </label>
+            <input type="text" id="ICorreo" placeholder="Ingresa tu correo" >
+        </div>
+
+        <div>
+            <label>A que Rol perteneces?</label>  
+            <input class="input" type="radio" id="OpcionAdm" name="Eleccion" value="Administrador" required>
+            <label for="OpcionAdm"> Administrador </label>
+
+            <input class="input" type="radio" id="OpcionUs" name="Eleccion" value="Usuario">
+            <label for="OpcionUs"> Usuario </label>
+        </div>
+
+        <button type="submit" class="button"> Agregar a la tabla</button>
+
+    </form>
+
+    <script src="acciones.js"></script>
+    
+</body>
+</html>

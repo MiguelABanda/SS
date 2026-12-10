@@ -1,0 +1,6 @@
+[
+    { "nombre": "Ana Puebla", "correo": "ana@example.com", "rol": "Consulta"}, 
+    { "nombre": "Luis Ejemplo", "correo": "luis@example.com", "rol": "Administrador" },
+    { "nombre": "Sofía Demo", "correo": "sofia@example.com", "rol": "Consulta" }
+
+]
