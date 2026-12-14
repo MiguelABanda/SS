@@ -1,54 +1,70 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Ejercicio1</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Ejercicio 1 — Usuarios</title>
 </head>
 <body>
-    <h1 class="titulo">Hola soy Miguel Banda</h1>
-    <p>Presentación: <br> Hola mi nombre es Miguel Banda actualmente me encuentro estudiando en FACPyA en la carrera de Tecnologias de la Información </p>
-    
-    <hr>
-    <p id="estado" aria-live="polite"></p>
-    <table class="table">
-        <thead>
+  <main class="contenedor">
+    <header class="encabezado">
+      <h1 class="titulo">Hola, soy Miguel Banda</h1>
+      <p class="presentacion">
+        Estudiante de Tecnologías de la Información en <strong>FACPyA</strong>.
+      </p>
+    </header>
+
+    <section class="tarjeta">
+      <p id="estado" class="estado" aria-live="polite"></p>
+
+      <div class="tabla-wrap">
+        <table class="table">
+          <thead>
             <tr>
-                <th>Nombre</th>
-                <th>Correo</th>
-                <th>Rol</th>
+              <th>Nombre</th>
+              <th>Correo</th>
+              <th>Rol</th>
             </tr>
-        </thead>
-        <tbody id="cuerpoTabla"></tbody>
-    </table>    
-    <hr>
+          </thead>
+          <tbody id="cuerpoTabla"></tbody>
+        </table>
+      </div>
+    </section>
 
-    <form id="formulario" action="">
-        <div>
-            <label for="INombre">Ingresa tu nombre</label>
-            <input type="text" id="INombre" placeholder="Ingresa tu nombre">
+    <section class="tarjeta">
+      <h2 class="subtitulo">Agregar usuario</h2>
+      <form id="formulario" class="formulario">
+        <div class="campo">
+          <label for="INombre">Nombre</label>
+          <input type="text" id="INombre" class="input-texto" placeholder="Ej. Ana Puebla">
         </div>
 
-        <div>
-            <label for="ICorreo">Ingresa tu correo </label>
-            <input type="text" id="ICorreo" placeholder="Ingresa tu correo" >
+        <div class="campo">
+          <label for="ICorreo">Correo</label>
+          <input type="email" id="ICorreo" class="input-texto" placeholder="Ej. ana@example.com">
         </div>
 
-        <div>
-            <label>A que Rol perteneces?</label>  
-            <input class="input" type="radio" id="OpcionAdm" name="Eleccion" value="Administrador" required>
-            <label for="OpcionAdm"> Administrador </label>
+        <fieldset class="campo-radio">
+          <legend>¿A qué rol perteneces?</legend>
+          <div class="radio-opciones">
+            <label class="radio-item" for="OpcionAdm">
+              <input type="radio" id="OpcionAdm" name="Eleccion" value="Administrador" required>
+              <span>Administrador</span>
+            </label>
 
-            <input class="input" type="radio" id="OpcionUs" name="Eleccion" value="Usuario">
-            <label for="OpcionUs"> Usuario </label>
-        </div>
+            <label class="radio-item" for="OpcionUs">
+              <input type="radio" id="OpcionUs" name="Eleccion" value="Usuario">
+              <span>Usuario</span>
+            </label>
+          </div>
+        </fieldset>
 
-        <button type="submit" class="button"> Agregar a la tabla</button>
+        <button type="submit" class="button">Agregar a la tabla</button>
+      </form>
+    </section>
+  </main>
 
-    </form>
-
-    <script src="acciones.js"></script>
-    
+  <script src="appp.js" defer></script>
 </body>
 </html>
